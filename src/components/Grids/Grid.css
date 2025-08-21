@@ -1,0 +1,36 @@
+.grid {
+    display: flex;
+    height: 400px;
+    width: 400px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.turn-highlight {
+    color: white;
+    width: 400px;
+    text-align: center;
+}
+
+.reset {
+    height: 50px;
+    width: 140px;
+    padding: auto;
+    border: none;
+    font-size: 1rem;
+    background-color: rgb(43, 42, 42);
+    color: whitesmoke;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    margin-left: 130px;
+
+
+
+}
+
+button::first-letter {
+    font-size: 1.5rem;
+    color: rgb(154, 116, 44)
+}

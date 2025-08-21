@@ -1,0 +1,10 @@
+.card {
+    background-color: var(--yellow);
+    height: 125px;
+    width: 125px;
+    border: 1px solid black;
+    border-radius: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
